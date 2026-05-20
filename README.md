@@ -134,7 +134,7 @@ openmercat-db migrate
 docker compose up --build api
 
 # Or locally with the venv active
-uvicorn openmercat.main:app --reload
+uvicorn openmercat.api.main:app --reload
 ```
 
 Verify: `curl http://localhost:8000/health`
