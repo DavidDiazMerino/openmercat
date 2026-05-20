@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-BASE_URL="${BASE_URL:-http://127.0.0.1:8001}"
+BASE_URL="${BASE_URL:-http://127.0.0.1:8000}"
 RUNS="${RUNS:-5}"
 SEASON="${SEASON:-2025-26}"
 TEMPLATE_ID="${TEMPLATE_ID:-33333333-3333-4333-8333-333333333333}"

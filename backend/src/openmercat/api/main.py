@@ -831,7 +831,7 @@ def is_crawler(user_agent: str) -> bool:
 
 
 def vite_index_html() -> str:
-    index_path = Path(__file__).resolve().parents[4] / "frontend" / "dist" / "index.html"
+    index_path = Path(settings.frontend_dist_path) / "index.html"
     if index_path.exists():
         return index_path.read_text(encoding="utf-8")
     return '<div id="root"></div><script type="module" src="/src/main.tsx"></script>'
